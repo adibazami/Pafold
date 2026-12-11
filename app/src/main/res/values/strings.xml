@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">Kertas</string>
+
+    <!-- Home Screen -->
+    <string name="home_pinned_section_title">TERSEMAT</string>
+    <string name="home_empty_pinned_title">Lembar masih kosong</string>
+    <string name="home_empty_pinned_subtitle">Ketuk tombol di bawah untuk memilih aplikasi favoritmu</string>
+    <string name="home_all_apps_button">Semua Aplikasi</string>
+    <string name="home_search_hint">Cari aplikasi…</string>
+    <string name="home_swipe_hint">Geser ke atas untuk laci aplikasi</string>
+    <string name="home_settings_cd">Pengaturan Gaya Kertas</string>
+    <string name="home_dialer_cd">Buka Telepon</string>
+    <string name="home_camera_cd">Buka Kamera</string>
+    <string name="home_battery_format">%1$d%%</string>
+    <string name="home_charging_format">%1$d%% ⚡</string>
+    <string name="home_set_default_banner">Jadikan Launcher Utama</string>
+    <string name="home_default_active_badge">LAUNCHER UTAMA</string>
+    <string name="home_pin_more_action">Atur Sematan</string>
+    <string name="home_greeting_morning">Selamat pagi</string>
+    <string name="home_greeting_afternoon">Selamat siang</string>
+    <string name="home_greeting_evening">Selamat sore</string>
+    <string name="home_greeting_night">Selamat malam</string>
+
+    <!-- App Drawer -->
+    <string name="drawer_title">Indeks Aplikasi</string>
+    <string name="drawer_app_count">%1$d aplikasi</string>
+    <string name="drawer_back_cd">Kembali ke Beranda</string>
+    <string name="drawer_clear_search_cd">Hapus pencarian</string>
+    <string name="drawer_empty_search_title">Tidak ditemukan</string>
+    <string name="drawer_empty_search_subtitle">Tidak ada aplikasi yang cocok dengan “%1$s”</string>
+    <string name="drawer_pinned_tag">TERSEMAT</string>
+    <string name="drawer_more_options_cd">Opsi untuk %1$s</string>
+
+    <!-- App Actions Sheet -->
+    <string name="action_open_app">Buka Aplikasi</string>
+    <string name="action_pin_app">Sematkan ke Beranda</string>
+    <string name="action_unpin_app">Lepas dari Beranda</string>
+    <string name="action_app_info">Info Aplikasi</string>
+    <string name="action_uninstall_app">Copot Pemasangan</string>
+    <string name="action_move_up">Geser ke Atas</string>
+    <string name="action_move_down">Geser ke Bawah</string>
+    <string name="action_launch_error">Tidak dapat membuka %1$s</string>
+
+    <!-- Paper Studio / Settings -->
+    <string name="settings_title">Gaya Kertas</string>
+    <string name="settings_subtitle">Sesuaikan rasa dan tampilan lembar berandamu</string>
+    <string name="settings_close_cd">Tutup Pengaturan</string>
+    <string name="settings_section_paper_tone">WARNA KERTAS</string>
+    <string name="settings_section_paper_pattern">POLA LEMBAR</string>
+    <string name="settings_section_icon_style">GAYA IKON</string>
+    <string name="settings_section_clock_display">TAMPILAN JAM &amp; BERANDA</string>
+    <string name="settings_section_system">SISTEM LAUNCHER</string>
+
+    <!-- Paper Tones -->
+    <string name="tone_cream">Krem Hangat</string>
+    <string name="tone_cotton">Putih Kapas</string>
+    <string name="tone_kraft">Kraft Klasik</string>
+    <string name="tone_charcoal">Tinta Malam</string>
+
+    <!-- Paper Patterns -->
+    <string name="pattern_ruled">Bergaris</string>
+    <string name="pattern_dotted">Titik</string>
+    <string name="pattern_grid">Kotak</string>
+    <string name="pattern_plain">Polos</string>
+
+    <!-- Icon Styles -->
+    <string name="icon_style_ink">Tinta Monokrom</string>
+    <string name="icon_style_original">Warna Asli</string>
+    <string name="icon_style_text_only">Teks Saja</string>
+
+    <!-- Settings Toggles -->
+    <string name="setting_clock_24h">Format 24 Jam</string>
+    <string name="setting_clock_24h_desc">Tampilkan waktu sebagai 14:30, bukan 02:30 PM</string>
+    <string name="setting_show_greeting">Tampilkan Sapaan</string>
+    <string name="setting_show_greeting_desc">Baris sapaan singkat di bawah jam beranda</string>
+    <string name="setting_paper_grain">Tekstur Serat Kertas</string>
+    <string name="setting_paper_grain_desc">Lapisan serat kertas halus di latar belakang</string>
+    <string name="setting_set_default_title">Jadikan Launcher Utama</string>
+    <string name="setting_set_default_desc_inactive">Pilih Kertas sebagai aplikasi Beranda bawaan ponsel</string>
+    <string name="setting_set_default_desc_active">Kertas sudah aktif sebagai launcher utama</string>
+    <string name="setting_refresh_apps">Muat Ulang Daftar Aplikasi</string>
+    <string name="setting_refresh_apps_desc">Perbarui aplikasi terpasang pada perangkat ini</string>
+
+    <!-- Accessibility / Content Descriptions -->
+    <string name="cd_paper_texture">Tekstur kertas latar belakang</string>
+    <string name="cd_app_icon">Ikon %1$s</string>
+</resources>
